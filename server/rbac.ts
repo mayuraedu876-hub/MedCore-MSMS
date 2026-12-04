@@ -1,0 +1,81 @@
+import { Permission, StaffRole } from '../src/shared/types.ts';
+
+export const ROLE_PERMISSIONS: Record<StaffRole, Permission[]> = {
+  OWNER: [
+    'dashboard:view',
+    'pos:operate',
+    'pos:discount_override',
+    'rx:review',
+    'inventory:view',
+    'inventory:manage',
+    'inventory:adjust',
+    'purchasing:view',
+    'purchasing:manage',
+    'purchasing:approve',
+    'grn:receive',
+    'returns:process',
+    'reports:view',
+    'reports:export',
+    'admin:staff',
+    'admin:settings',
+    'admin:audit',
+  ],
+  ADMIN: [
+    'dashboard:view',
+    'pos:operate',
+    'pos:discount_override',
+    'inventory:view',
+    'inventory:manage',
+    'inventory:adjust',
+    'purchasing:view',
+    'purchasing:manage',
+    'purchasing:approve',
+    'grn:receive',
+    'returns:process',
+    'reports:view',
+    'reports:export',
+    'admin:staff',
+    'admin:settings',
+    'admin:audit',
+  ],
+  PHARMACIST: [
+    'dashboard:view',
+    'pos:operate',
+    'rx:review',
+    'inventory:view',
+    'inventory:manage',
+    'returns:process',
+  ],
+  CASHIER: [
+    'dashboard:view',
+    'pos:operate',
+    'inventory:view',
+    'returns:process',
+  ],
+  INVENTORY: [
+    'dashboard:view',
+    'inventory:view',
+    'inventory:manage',
+    'inventory:adjust',
+    'purchasing:view',
+    'purchasing:manage',
+    'grn:receive',
+  ],
+  ACCOUNTANT: [
+    'dashboard:view',
+    'inventory:view',
+    'purchasing:view',
+    'reports:view',
+    'reports:export',
+  ],
+  AUDITOR: [
+    'dashboard:view',
+    'inventory:view',
+    'reports:view',
+    'admin:audit',
+  ],
+};
+
+export function hasPermission(role: StaffRole, permission: Permission): boolean {
+  return ROLE_PERMISSIONS[role]?.includes(permission) ?? false;
+}

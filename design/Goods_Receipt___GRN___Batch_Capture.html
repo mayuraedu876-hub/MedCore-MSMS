@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goods Receipt (GRN) — MedCore MSMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="489776652f09a5a0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#C4FFCC',
+        'on-success-container': '#00210B',
+        'warning': '#805600',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDDB0',
+        'on-warning-container': '#281800',
+        'light-primary': '#004C22',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#166534',
+        'light-on-primary-container': '#93E0A2',
+        'light-secondary': '#805600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEB63C',
+        'light-on-secondary-container': '#6E4900',
+        'light-tertiary': '#722736',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F3E4C',
+        'light-on-tertiary-container': '#FFBFC6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF3',
+        'light-on-background': '#181D18',
+        'light-surface': '#F7FAF3',
+        'light-surface-dim': '#D7DBD4',
+        'light-surface-bright': '#F7FAF3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5ED',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E6E9E2',
+        'light-surface-container-highest': '#E0E4DC',
+        'light-on-surface': '#181D18',
+        'light-surface-variant': '#DBE5D9',
+        'light-on-surface-variant': '#404940',
+        'light-outline': '#707A6F',
+        'light-outline-variant': '#BFC9BD',
+        'light-inverse-surface': '#2D322D',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#8BD79B',
+        'dark-primary': '#8BD79B',
+        'dark-on-primary': '#003918',
+        'dark-primary-container': '#166534',
+        'dark-on-primary-container': '#93E0A2',
+        'dark-secondary': '#FFBA46',
+        'dark-on-secondary': '#442C00',
+        'dark-secondary-container': '#C68700',
+        'dark-on-secondary-container': '#3E2800',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#5C1626',
+        'dark-tertiary-container': '#8F3E4C',
+        'dark-on-tertiary-container': '#FFBFC6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DC',
+        'dark-surface': '#101410',
+        'dark-surface-dim': '#101410',
+        'dark-surface-bright': '#363A35',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B26',
+        'dark-surface-container-highest': '#323631',
+        'dark-on-surface': '#E0E4DC',
+        'dark-surface-variant': '#404940',
+        'dark-on-surface-variant': '#BFC9BD',
+        'dark-outline': '#899388',
+        'dark-outline-variant': '#404940',
+        'dark-inverse-surface': '#E0E4DC',
+        'dark-inverse-on-surface': '#2D322D',
+        'dark-inverse-primary': '#1F6C3A',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <aside class="w-full lg:w-56 shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant lg:min-h-screen flex flex-col justify-between">
+      <div class="p-4 flex flex-col gap-6">
+        <div class="flex items-center gap-2.5 px-2">
+          <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_pharmacy</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-headline text-title-sm text-light-on-surface">MedCore MSMS</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Central Pharmacy</span>
+          </div>
+        </div>
+        <nav aria-label="Primary navigation" class="flex flex-row lg:flex-col gap-1 overflow-x-auto lg:overflow-visible">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="../pos-checkout/PosCheckout.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">point_of_sale</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Point of Sale</span>
+          </a>
+          <a href="../inventory/Inventory.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Inventory</span>
+          </a>
+          <a href="../purchasing/Purchasing.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-sm bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Purchasing</span>
+          </a>
+          <a href="../prescription-review/PrescriptionReview.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">prescriptions</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Prescriptions</span>
+          </a>
+          <a href="../reports/Reports.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Reports</span>
+          </a>
+          <a href="../administration/Administration.html" class="flex items-center gap-2.5 px-3 py-2 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Administration</span>
+          </a>
+        </nav>
+      </div>
+      <div class="hidden lg:flex items-center justify-between gap-2 p-4 border-t border-light-outline-variant">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center border border-light-outline-variant shrink-0">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">RK</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Rohan Kulkarni</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Owner · Admin</span>
+          </div>
+        </div>
+        <a href="../sign-in/SignIn.html" aria-label="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="../purchasing/Purchasing.html" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Purchasing</span>
+          </a>
+          <div class="flex flex-col">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Goods Receipt (GRN-2026-0315)</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Against PO-2026-0418 · Apex Pharma Distributors · Batch &amp; Expiry mandatory</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-6 flex flex-col gap-5">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-3 py-2.5"><span class="font-label text-label-sm text-light-on-surface-variant">Product</span></th>
+                  <th scope="col" class="px-3 py-2.5 text-right"><span class="font-label text-label-sm text-light-on-surface-variant">Ordered</span></th>
+                  <th scope="col" class="px-3 py-2.5 text-right"><span class="font-label text-label-sm text-light-on-surface-variant">Accepted</span></th>
+                  <th scope="col" class="px-3 py-2.5"><span class="font-label text-label-sm text-light-on-surface-variant">Batch Number</span></th>
+                  <th scope="col" class="px-3 py-2.5"><span class="font-label text-label-sm text-light-on-surface-variant">Expiry Date</span></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-3 py-2.5"><span class="font-title text-title-sm">Metformin HCl 850mg</span></td>
+                  <td class="px-3 py-2.5 text-right"><span class="font-mono text-mono-sm tabular-nums">100</span></td>
+                  <td class="px-3 py-2.5 text-right"><input type="number" value="100" class="w-20 px-2 py-1 rounded-sm border border-light-outline-variant text-right font-mono text-mono-sm"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="B-8821M" class="w-32 px-2 py-1 rounded-sm border border-light-outline-variant font-mono text-mono-sm"></td>
+                  <td class="px-3 py-2.5"><input type="date" value="2028-06-30" class="px-2 py-1 rounded-sm border border-light-outline-variant font-mono text-mono-sm"></td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2.5"><span class="font-title text-title-sm">Atorvastatin 20mg Tabs</span></td>
+                  <td class="px-3 py-2.5 text-right"><span class="font-mono text-mono-sm tabular-nums">80</span></td>
+                  <td class="px-3 py-2.5 text-right"><input type="number" value="60" class="w-20 px-2 py-1 rounded-sm border border-light-outline-variant text-right font-mono text-mono-sm"></td>
+                  <td class="px-3 py-2.5"><input type="text" value="B-9104K" class="w-32 px-2 py-1 rounded-sm border border-light-outline-variant font-mono text-mono-sm"></td>
+                  <td class="px-3 py-2.5"><input type="date" value="2028-03-15" class="px-2 py-1 rounded-sm border border-light-outline-variant font-mono text-mono-sm"></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="grn-banner" class="hidden px-4 py-2.5 rounded-sm bg-success-container text-on-success-container">
+          <span class="font-body text-body-sm">GRN-2026-0315 confirmed · 160 units posted to stock ledger · 20 units remain on partial PO.</span>
+        </div>
+
+        <div class="flex items-center justify-end gap-3">
+          <a href="../purchasing/Purchasing.html" class="px-4 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg text-light-on-surface">Cancel</a>
+          <button id="confirm-grn-btn" type="button" class="px-4 py-2 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">Confirm Goods Receipt</button>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.getElementById('confirm-grn-btn').addEventListener('click', () => {
+      document.getElementById('grn-banner').classList.remove('hidden');
+    });
+  </script>
+
+
+</body></html>

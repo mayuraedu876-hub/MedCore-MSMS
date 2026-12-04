@@ -1,0 +1,6 @@
+{
+  "name": "MedCore MSMS",
+  "description": "Medical Store Management System with FEFO batch inventory, POS counter checkout, prescription review, procurement, returns, reporting, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

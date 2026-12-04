@@ -17,7 +17,7 @@ import { StaffRole } from './src/shared/types.ts';
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   app.use(express.json({ limit: '1mb' }));
 
@@ -91,6 +91,11 @@ async function startServer() {
   });
 
   app.post('/api/auth/role-session', (req, res) => {
+    if (process.env.NODE_ENV === 'production') {
+      res.status(404).json({ error: 'Not found' });
+      return;
+    }
+
     const role = typeof req.body?.role === 'string' ? (req.body.role as StaffRole) : 'OWNER';
     const user = db.findUserByRole('tenant-central-pharmacy', role);
     if (!user) {
@@ -120,6 +125,11 @@ async function startServer() {
   });
 
   app.post('/api/auth/reset-password', (req, res) => {
+    if (process.env.NODE_ENV === 'production') {
+      res.status(404).json({ error: 'Not found' });
+      return;
+    }
+
     const email = typeof req.body?.email === 'string' ? req.body.email.trim() : '';
     const newPassword = typeof req.body?.newPassword === 'string' ? req.body.newPassword : '';
     if (!email || newPassword.length < 6) {
